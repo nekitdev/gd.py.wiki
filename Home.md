@@ -6,7 +6,8 @@ Here is little example of usage of this library:
 ```python
 import gd #importing gd module
 client = gd.client() #most of the functions are based on 'gd.client()'
-song = client.get_song(633206) #searches gd servers for song by this id, returns 'gd.Song()' object if succeeded, raises error otherwise
+song = client.get_song(633206) #searches gd servers for song by this id, 
+#returns 'gd.Song()' object if succeeded, raises error otherwise
 print(song)
 ```
 output:
